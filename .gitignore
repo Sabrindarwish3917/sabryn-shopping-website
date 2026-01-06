@@ -1,0 +1,17 @@
+# OS junk files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Godot files/folders
+.import/
+.export/
+.cache/
+
+# Archives and executables
+*.exe
+*.zip
+
+# Other ignored files
+*.log
+node_modules/

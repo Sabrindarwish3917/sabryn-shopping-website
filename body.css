@@ -206,6 +206,7 @@ hr {
     grid-template-columns: 2fr 1fr; 
     margin-bottom: 30px;
     margin-left: 50px;
+    margin-right: 50px;
 
 
 
@@ -216,7 +217,9 @@ hr {
 }
 
 .section-1{
+    height: 500px;
     width: 340px;
+    object-fit: cover;
     border-top-left-radius: 50px;
     border: solid;
     border-width: 10px;
@@ -229,13 +232,16 @@ hr {
 }
 
 .section-2{
+     height: 500px;
     width: 340px;
+    object-fit: cover;
     border-bottom-right-radius: 50px;
     border: solid;
     border-width: 10px;
     border-color:#fb6d00;
     border-left: none;
     border-top: none;
+    margin-right: none;
 
     
 
@@ -272,8 +278,8 @@ hr {
     border-top: none;
     border-width: 10px;
     margin: auto;
-    padding-left: 20px;
-    padding-right: 20px;
+    padding-right: 120px;
+    padding-left: 120px;
 }
 
 .shop-now-btn2{
@@ -289,7 +295,7 @@ hr {
     box-shadow: 2px 2px 5px rgb(169, 136, 4);
     cursor: pointer;
     transition: all 0.4s ease;
-    margin-left: 15px;
+
     border-width: 0px;
     
    
@@ -305,25 +311,27 @@ hr {
 }
 
 .g{
-    
-    border-width: 3px;
-    border-style: solid;
-    border-color: #fb6d00;
+    width: 110px;
+    height: 160px;
+    object-fit: cover;
+   
     
 }
 
 .category-detail-grid{
     background-color: rgb(255, 255, 255);
     padding: 20px;
+    width: 1000px;
     
    
     
 }
 
 .category-detail-grid-2{
-    margin-right: 140px;
+    margin-right: px;
     background-color: rgb(255, 255, 255);
     padding: 20px;
+    width: 1000px;
 }
 
 .main-sec-shop{

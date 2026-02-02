@@ -1,94 +1,159 @@
-a{  
+a {  
     text-decoration: none;
     margin: auto;
-    font-family: poppins, sans-serif;
-    color: rgb(0, 0, 0);
-    font-weight: 500;
+    font-family: "Segoe UI", sans-serif;
+    color: #2a1c0f; /* dark brown for orange theme */
     font-size: 16px;
     font-weight: bold;
-
 }
 
-a:hover{
-    transform: scale(1.05);
-    color: red;
-    text-decoration: underline;
+a:hover {
+    color: #fb6d00; /* footer orange */
+    text-decoration: none;
 }
 
-.header{
+/* Header */
+.header {
     display: flex;
     flex-direction: row;
     height: 100px;
-    background-color: rgb(235, 235, 235);
+    background-color: #fff3e6; /* light orange-tinted grey */
     position: fixed;
-    top: 0;              /* stick to the top */
+    top: 0;
     left: 0;
-    width: 100%;         /* full width of page */
-    z-index: 1000;       /* keeps it above other elements */
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(251, 109, 0, 0.15);
 }
 
-.left{ 
+/* Sections */
+.left { 
     flex: 1;
     display: flex;
     align-items: center;
-    background-color: rgb(235, 235, 235);
+    background-color: transparent;
 }
 
-.middle{
+.middle {
     display: flex; 
     width: 715px;
     min-width: 580px;
-    background-color: rgb(235, 235, 235);
-    
-
+    background-color: transparent;
 }
 
-.right{
+.right {
     display: flex;
     align-items: center;
     width: 410px;
-    background-color: rgb(235, 235, 235);
+    background-color: transparent;
 }
 
-input{
-    
+/* Search Input */
+input {
     border-radius: 50px;
-    height: 25px;
+    height: 30px;
     padding-left: 15px;
-    box-shadow: 2px 2px 8px;
+    box-shadow: 2px 2px 8px rgba(251, 109, 0, 0.35);
     margin-left: 20px;
     margin-right: 25px;
-    border-color: #fb6d00;
-    border-width: 5px;
-    
+    border: 2px solid #fb6d00;
+    outline: none;
 }
 
-input:hover{
+input:hover {
     transform: scale(1.05);
 }
 
-
-
-.header-icons{
+/* Icons */
+.header-icons {
     width: 20px;
     margin: auto;
     cursor: pointer;
+    color: #2a1c0f;
 }
 
-.header-icons:hover{
+.header-icons:hover {
     transform: scale(1.2);
+    color: #fb6d00;
 }
 
-
-
-.header-logo{
+/* Logo */
+.header-logo {
     display: flex;
     width: 200px;
     margin-left: 75px;
-
-
 }
 
 
+/* Tablet screens (<=1024px) */
+@media (max-width: 1024px) {
+  .middle {
+    width: auto;
+    min-width: 0;
+  }
+  
+  .right {
+    width: auto;
+  }
+  
+  .header-logo {
+    margin-left: 30px;
+  }
+}
 
+/* Mobile screens (<=768px) */
+@media (max-width: 768px) {
+  .header {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 10px 0;
+    justify-content: center;
+  }
 
+  .left,
+  .middle,
+  .right {
+    width: 100%;
+    justify-content: center;
+    margin-top: 8px;
+  }
+  
+  .middle {
+    order: 3;
+  }
+
+  .right {
+    order: 2;
+  }
+
+  .left {
+    order: 1;
+  }
+  
+  .header-logo {
+    margin-left: 0;
+  }
+  
+  input {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    margin-bottom: 10px;
+  }
+}
+
+/* Extra small screens (<=480px) */
+@media (max-width: 480px) {
+  a {
+    font-size: 14px;
+  }
+
+  .header-icons {
+    width: 18px;
+  }
+
+  input {
+    height: 28px;
+  }
+}

@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400&display=swap');
+
+
 * {
   margin: 0;
   padding: 0;
@@ -40,6 +43,8 @@
   font-size: 14px;
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.85);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.8;
 }
 
 /* Headings */
@@ -47,6 +52,9 @@
   margin-bottom: 15px;
   font-size: 18px;
   color: #ffffff;
+  font-family: 'Instrument Serif', serif;
+  letter-spacing: 0.05em;
+  
 }
 
 /* Links */
@@ -90,7 +98,10 @@
 .newsletter p {
   font-size: 14px;
   margin-bottom: 15px;
+  line-height: 1.6;
   color: rgba(255, 255, 255, 0.85);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.8;
 }
 
 .newsletter-box {
@@ -101,9 +112,11 @@
 .newsletter-box input {
   flex: 1;
   padding: 10px 12px;
+  margin-left: 0px;
   border-radius: 6px;
   border: none;
   outline: none;
+ 
 }
 
 .newsletter-box button {
@@ -113,8 +126,13 @@
   cursor: pointer;
   background: #2a1c0f;
   color: #ffffff;
-  font-weight: 600;
   transition: 0.3s;
+   font-family: 'Inter', sans-serif;
+   letter-spacing: 0.3em;
+   text-transform: uppercase;
+   font-weight: 500;
+
+
 }
 
 .newsletter-box button:hover {
@@ -135,6 +153,8 @@
   margin-left: auto;
   margin-right: auto;
   color: rgba(255, 255, 255, 0.8);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.8;
 }
 
 .footer-links a {
@@ -154,6 +174,7 @@
   height: auto;
   margin-bottom: 10px;
 }
+
 
 /* Responsive */
 @media (max-width: 600px) {

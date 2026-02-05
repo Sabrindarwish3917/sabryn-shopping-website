@@ -1,15 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400&display=swap');
+
 a {  
     text-decoration: none;
     margin: auto;
-    font-family: "Segoe UI", sans-serif;
+    font-family: 'Inter', sans-serif;
     color: #2a1c0f; /* dark brown for orange theme */
     font-size: 16px;
-    font-weight: bold;
+    letter-spacing: 0.3em;
+    font-weight: 500;
+    text-transform: uppercase;
 }
 
 a:hover {
     color: #fb6d00; /* footer orange */
     text-decoration: none;
+    font-size: 18px;
+    transition: all 0.2s ease-in-out;
 }
 
 /* Header */
@@ -85,6 +91,8 @@ input:hover {
 }
 
 
+
+
 /* Tablet screens (<=1024px) */
 @media (max-width: 1024px) {
   .middle {
@@ -100,6 +108,8 @@ input:hover {
     margin-left: 30px;
   }
 }
+
+
 
 /* Mobile screens (<=768px) */
 @media (max-width: 768px) {
